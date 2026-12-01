@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Walima invitation of Dr. Maira Tahir and Dr. Zaigham Amjad">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Maira &amp; Zaigham Walima Invitation">
+<meta property="og:description" content="Walima invitation of Dr. Maira Tahir and Dr. Zaigham Amjad — Friday, 18 December 2026, Noor Mahal Marquee, Islamabad.">
+<meta property="og:image" content="https://walima-invitation01-8irj.vercel.app/walima-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Elegant sage, ivory and gold Walima invitation with host name Begum &amp; Brig Rehman Tahir SI(M)">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Maira &amp; Zaigham Walima Invitation">
+<meta name="twitter:description" content="Walima invitation — Friday, 18 December 2026, Noor Mahal Marquee, Islamabad.">
+<meta name="twitter:image" content="https://walima-invitation01-8irj.vercel.app/walima-og.jpg">
+<title>Maira & Zaigham Walima Invitation</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Pinyon+Script&display=swap">
+<style>
+/* Layout: sage double doors open onto an ivory page holding one tall sage card, framed by
+   white roses and a gold chandelier. Content follows the printed Barat card top to bottom. */
+:root {
+  --ivory: #fbf4e6;
+  --ivory-2: #f3e9d3;
+  --sage: #cdd4b4;
+  --sage-2: #b9c39c;
+  --sage-d: #94a275;
+  --olive: #4e5c37;
+  --ink: #2b3320;
+  --gold: #a07d2a;
+  --gold-d: #7a5c17;
+  --gold-l: #d2b062;
+  --font-script: "Pinyon Script", "Snell Roundhand", "Apple Chancery", cursive;
+  --font-body: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--ivory);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1.2rem;
+  line-height: 1.5;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  overflow-x: hidden;
+}
+body.locked { overflow: hidden; height: 100%; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.script { font-family: var(--font-script); font-weight: 400; line-height: 1.15; padding-block: .06em; }
+.gold {
+  color: var(--gold-d);
+  background: linear-gradient(100deg, #6f5314 0%, #8f6f22 38%, #b8923a 50%, #8f6f22 62%, #6f5314 100%);
+  background-size: 260% 100%;
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer 9s linear infinite;
+}
+@keyframes shimmer { from { background-position: 130% 0; } to { background-position: -130% 0; } }
+.caps { text-transform: uppercase; letter-spacing: .16em; }
+
+/* parallax background washes + petals */
+#bg { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+#bg i { position: absolute; border-radius: 50%; filter: blur(50px); will-change: transform; }
+#bg i:nth-child(1) { width: 70vmax; height: 70vmax; left: -30vmax; top: -20vmax; background: rgba(185,195,156,.45); }
+#bg i:nth-child(2) { width: 60vmax; height: 60vmax; right: -28vmax; top: 40vh; background: rgba(210,176,98,.18); }
+#fx { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 5; }
+
+/* ornaments */
+.fleuron { display: block; width: min(15rem, 70%); height: auto; margin: 1.4rem auto; color: var(--gold); }
+.cluster { position: absolute; width: clamp(120px, 38vw, 210px); height: auto; pointer-events: none; z-index: 1; }
+.cluster.tl { top: -6px; left: -6px; }
+.cluster.tr { top: -6px; right: -6px; transform: scaleX(-1); }
+.cluster.bl { bottom: -6px; left: -6px; transform: scaleY(-1); }
+.cluster.br { bottom: -6px; right: -6px; transform: scale(-1, -1); }
+
+/* ---------- gate ---------- */
+#gate { position: fixed; inset: 0; z-index: 50; perspective: 1800px; overflow: hidden;
+  background: radial-gradient(circle at 50% 45%, #fffaf0, var(--ivory-2) 70%);
+  transition: opacity .9s ease; }
+#gate.fade { opacity: 0; pointer-events: none; }
+#gate.gone { display: none; }
+.door { position: absolute; top: 0; bottom: 0; width: 50.3%; z-index: 2;
+  background:
+    radial-gradient(ellipse at 50% 20%, rgba(255,255,255,.28), transparent 60%),
+    linear-gradient(180deg, #c3cca7, #aab58c);
+  transition: transform 1.7s cubic-bezier(.65,0,.25,1) .15s; backface-visibility: hidden; }
+.door::before { content: ""; position: absolute; inset: 7% 9% 9%; border: 1.5px solid rgba(160,125,42,.55); border-radius: 4px; }
+.door::after { content: ""; position: absolute; inset: calc(7% + 9px) calc(9% + 9px) calc(9% + 9px); border: 1px solid rgba(160,125,42,.3); border-radius: 2px; }
+.door.l { left: 0; transform-origin: left center; box-shadow: inset -2px 0 6px rgba(0,0,0,.12); }
+.door.r { right: 0; transform-origin: right center; box-shadow: inset 2px 0 6px rgba(0,0,0,.12); }
+.handle { position: absolute; top: 88%; width: 9px; height: 64px; border-radius: 6px; z-index: 1; transform: translateY(-50%);
+  background: linear-gradient(90deg, #8f6f22, #e2c373 50%, #8f6f22); box-shadow: 0 2px 5px rgba(0,0,0,.3); }
+.door.l .handle { right: 14px; } .door.r .handle { left: 14px; }
+#gate.open .door.l { transform: rotateY(-108deg); }
+#gate.open .door.r { transform: rotateY(108deg); }
+.gate-corner { position: absolute; z-index: 3; width: clamp(130px, 40vw, 230px); height: auto; pointer-events: none; transition: opacity .7s; }
+.gate-corner.tl { top: 0; left: 0; } .gate-corner.tr { top: 0; right: 0; transform: scaleX(-1); }
+.gate-corner.bl { bottom: 0; left: 0; transform: scaleY(-1); } .gate-corner.br { bottom: 0; right: 0; transform: scale(-1,-1); }
+#gate.open .gate-corner, #gate.open .gate-content { opacity: 0; }
+.gate-content { position: absolute; inset: 0; z-index: 4; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: .5rem;
+  padding: calc(env(safe-area-inset-top, 0px) + 7.5rem) max(24px, env(safe-area-inset-right, 0px)) calc(env(safe-area-inset-bottom, 0px) + 6rem) max(24px, env(safe-area-inset-left, 0px));
+  transition: opacity .6s ease; }
+.g-bism { font-style: italic; font-size: 1.15rem; color: var(--olive); max-width: 21rem; margin: 0; animation: rise 1.4s ease both .2s; }
+.g-names { font-size: clamp(2.6rem, 12.5vw, 4.2rem); color: var(--ink); animation: rise 1.6s ease both 1.1s; }
+.g-names .amp { display: block; font-family: var(--font-body); font-style: italic; font-size: .42em; color: var(--gold-d); margin: .05em 0; }
+.g-barat { margin: .2rem 0 .8rem; letter-spacing: .4em; text-transform: uppercase; font-size: .95rem; color: var(--olive); animation: rise 1.4s ease both 1.9s; }
+.btn {
+  appearance: none; cursor: pointer; text-decoration: none; border: 0;
+  display: inline-flex; align-items: center; justify-content: center; gap: .6rem; min-height: 50px; padding: .8rem 2.2rem;
+  font: 600 .92rem var(--font-body); letter-spacing: .24em; text-transform: uppercase; color: #fffaf0;
+  background: linear-gradient(135deg, #5d6c40, var(--olive)); border-radius: 2px;
+  box-shadow: 0 8px 20px rgba(78,92,55,.35), inset 0 0 0 1px rgba(210,176,98,.7); transition: transform .25s, box-shadow .25s;
+}
+.btn:hover { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(78,92,55,.42), inset 0 0 0 1px var(--gold-l); }
+.btn.ghost { background: transparent; color: var(--olive); box-shadow: inset 0 0 0 1.5px var(--gold); }
+#open-btn { animation: rise 1.4s ease both 2.5s; }
+@keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+
+/* ---------- main card ---------- */
+main { position: relative; z-index: 2; max-width: 40rem; margin: 0 auto; padding-block: clamp(1rem, 4vw, 2.5rem); }
+.card {
+  position: relative; text-align: center;
+  background: radial-gradient(ellipse at 50% 0%, rgba(255,255,255,.35), transparent 55%), linear-gradient(180deg, var(--sage), var(--sage-2));
+  border: 1px solid var(--gold); outline: 1px solid rgba(160,125,42,.4); outline-offset: 6px; border-radius: 3px;
+  padding: clamp(7.2rem, 36vw, 11rem) clamp(1.1rem, 6vw, 3rem) clamp(7rem, 34vw, 10rem);
+  box-shadow: 0 24px 60px rgba(78,92,55,.22);
+}
+.card::before { content: ""; position: absolute; inset: 9px; border: 1px solid rgba(160,125,42,.35); pointer-events: none; }
+.chand { position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: clamp(120px, 30vw, 170px); height: auto; z-index: 1; transform-origin: 50% 0; animation: sway 7s ease-in-out infinite alternate; }
+@keyframes sway { from { transform: translateX(-50%) rotate(-1.2deg); } to { transform: translateX(-50%) rotate(1.2deg); } }
+
+.bism { font-style: italic; font-size: 1.1rem; margin: 0 0 .9rem; color: var(--olive); }
+.hosts { font-size: clamp(1.65rem, 7.8vw, 3.45rem); margin: 0 0 .3rem; line-height: 1.18; overflow-wrap: anywhere; }
+.host-suffix { white-space: nowrap; display: inline-block; font-size: 1em; font-weight: 500; letter-spacing: .04em; }
+.req { font-style: italic; font-size: 1.25rem; margin: 0; }
+.etitle { font-size: clamp(2.6rem, 11.5vw, 4rem); margin: .1rem 0 .3rem; }
+.small-i { font-style: italic; font-size: 1.25rem; margin: .2rem 0; }
+.person { font-size: clamp(2.5rem, 11vw, 3.9rem); margin: .1rem 0; color: var(--ink); }
+.parents { font-style: italic; font-size: clamp(1.2rem, 4.8vw, 1.55rem); margin: .3rem 0 0; }
+.barat { font-size: clamp(3rem, 14vw, 4.8rem); margin: .3rem 0 0; }
+
+/* events */
+.events { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10.5rem), 1fr)); gap: 0; margin: 1.2rem 0 .4rem; }
+.ev { padding: 1rem .6rem 1.1rem; display: flex; flex-direction: column; align-items: center; gap: .2rem; min-width: 0; position: relative; }
+.ev + .ev::before { content: ""; position: absolute; left: 0; top: 14%; bottom: 14%; width: 1px; background: linear-gradient(180deg, transparent, var(--gold), transparent); }
+.ev .what { font-size: 1rem; letter-spacing: .2em; text-transform: uppercase; color: var(--olive); min-height: 1.5em; }
+.ev .num { font-size: 4.2rem; line-height: 1; font-weight: 500; }
+.ev .mo { font-size: 1.15rem; letter-spacing: .16em; text-transform: uppercase; line-height: 1.25; }
+.ev .time { font-size: 1.4rem; letter-spacing: .08em; font-weight: 500; }
+.ev svg { width: 58px; height: 58px; color: var(--ink); margin: .2rem 0; }
+@media (max-width: 559px) {
+  .hosts { font-size: clamp(1.55rem, 7vw, 2.35rem); }
+  .host-suffix { font-size: 1em; font-weight: 600; }
+  .events { gap: .2rem; }
+  .ev + .ev::before { left: 20%; right: 20%; top: 0; bottom: auto; width: auto; height: 1px; background: linear-gradient(90deg, transparent, var(--gold), transparent); }
+}
+
+/* venue */
+.vtag { display: inline-block; border: 1.5px solid var(--ink); padding: .1rem 1.8rem; font-weight: 600; letter-spacing: .08em; font-size: 1.15rem; margin-bottom: .4rem; transform: skewX(-8deg); }
+.vtag span { display: inline-block; transform: skewX(8deg); }
+.pin { width: 40px; height: 40px; color: var(--gold-d); display: block; margin: .2rem auto 0; }
+.vname { font-size: clamp(2.2rem, 9.5vw, 3.3rem); margin: .1rem 0; }
+.vloc { font-size: 1.4rem; margin: 0 0 1.2rem; letter-spacing: .03em; }
+
+/* bottom block */
+.foot { display: grid; grid-template-columns: 1fr; gap: 2rem; align-items: start; margin-top: .5rem; }
+@media (min-width: 640px) { .foot { grid-template-columns: 1fr auto 1fr; gap: 1rem; text-align: left; } .foot .rsvp { text-align: right; } }
+.foot h3 { font-style: italic; font-weight: 500; font-size: 1.35rem; margin: 0 0 .3rem; color: var(--gold-d); text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+.foot ul { list-style: none; margin: 0; padding: 0; font-weight: 600; font-size: 1.3rem; }
+.foot li { padding: .08rem 0; }
+.foot a.tel { text-decoration: none; display: inline-block; padding: .3rem .2rem; letter-spacing: .04em; font-variant-numeric: tabular-nums; border-bottom: 1px solid transparent; }
+.foot a.tel:hover { border-bottom-color: var(--gold); }
+.qr { display: block; width: 8.5rem; margin: 0 auto; background: #fff; padding: 6px; border: 1px solid var(--gold); }
+.qr img { display: block; width: 100%; height: auto; image-rendering: pixelated; }
+.qrcap { font-size: .85rem; letter-spacing: .16em; text-transform: uppercase; margin-top: .4rem; text-align: center; color: var(--olive); }
+.foot > div:nth-child(2) { order: 3; }
+@media (min-width: 640px) { .foot > div:nth-child(2) { order: 0; } }
+
+/* music */
+#music { position: fixed; z-index: 40; right: max(14px, env(safe-area-inset-right, 0px)); bottom: calc(14px + env(safe-area-inset-bottom, 0px));
+  display: none; align-items: center; gap: .55rem; min-height: 48px; padding: .4rem 1.1rem .4rem .8rem; cursor: pointer; border-radius: 999px;
+  font: 600 .85rem var(--font-body); letter-spacing: .16em; text-transform: uppercase; color: var(--ink);
+  background: rgba(251,244,230,.95); border: 1px solid var(--gold); box-shadow: 0 6px 18px rgba(43,51,32,.25); }
+#music.show { display: inline-flex; }
+#music svg { width: 20px; height: 20px; flex: none; color: var(--gold-d); }
+#music .bars { display: none; }
+#music.on .ico { display: none; }
+#music.on .bars { display: block; }
+#music .bars rect { transform-box: fill-box; transform-origin: bottom; animation: eq 1s ease-in-out infinite; }
+#music .bars rect:nth-child(2) { animation-delay: -.3s; } #music .bars rect:nth-child(3) { animation-delay: -.6s; }
+@keyframes eq { 0%,100% { transform: scaleY(.35); } 50% { transform: scaleY(1); } }
+#pop { position: fixed; z-index: 41; right: max(14px, env(safe-area-inset-right, 0px)); bottom: calc(72px + env(safe-area-inset-bottom, 0px)); max-width: min(19rem, calc(100% - 28px));
+  background: var(--olive); color: #fffaf0; padding: .8rem 1rem; border-radius: 6px; font-size: 1rem; line-height: 1.35; box-shadow: 0 8px 24px rgba(0,0,0,.3); }
+#pop a { color: var(--gold-l); font-weight: 600; }
+#yt { position: fixed; width: 1px; height: 1px; left: -9px; bottom: 0; opacity: 0; pointer-events: none; overflow: hidden; }
+footer { text-align: center; padding: 1.5rem 0 5.5rem; font-size: .95rem; letter-spacing: .1em; color: var(--olive); }
+
+.will { opacity: 0; transform: translateY(24px); transition: opacity 1.1s ease, transform 1.1s ease; }
+.will.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; }
+  html { scroll-behavior: auto; }
+  .will { opacity: 1; transform: none; }
+}
+</style>
+
+</head>
+<body>
+<div id="bg" aria-hidden="true"><i data-s=".06"></i><i data-s="-.05"></i></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<div id="gate" role="dialog" aria-label="Barat invitation cover">
+  <div class="door l"><span class="handle"></span></div>
+  <div class="door r"><span class="handle"></span></div>
+  <div id="gate-corners"></div>
+  <div class="gate-content">
+    <p class="g-bism" id="g-bism"></p>
+    <div class="script g-names" id="g-names"></div>
+    <div class="g-barat" id="g-barat"></div>
+    <button class="btn" id="open-btn" type="button">Open Invitation</button>
+  </div>
+</div>
+
+<main id="main" aria-label="Barat invitation">
+  <article class="card" id="card"></article>
+  <footer id="footer"></footer>
+</main>
+
+<button id="music" type="button" aria-pressed="false" aria-label="Music on or off">
+  <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6.500" cy="18" r="2.500"/><circle cx="17.500" cy="16" r="2.500"/></svg>
+  <svg class="bars" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><rect x="2" y="3" width="4" height="15" rx="1"/><rect x="8" y="3" width="4" height="15" rx="1"/><rect x="14" y="3" width="4" height="15" rx="1"/></svg>
+  <span id="music-label">Music On</span>
+</button>
+<div id="pop" role="status" hidden></div>
+<div id="yt"><div id="ytp"></div></div>
+
+<script>
+/* ==========================================================================
+   CONFIG  (edit everything here; nothing else in the file needs to change)
+   Source of truth: the printed Walima invitation card.
+   ========================================================================== */
+const CONFIG = {
+  bismillah: "In the Name of “Allah” The most Beneficent & the most Merciful",
+  hosts: "Begum & Brig Rehman Tahir SI(M)",
+  requestLine: "Request the pleasure of your company at the",
+  eventTitle: "Walima",
+  daughterLine: "of their beloved daughter",
+  bride: "Dr. Maira Tahir",
+  withWord: "with",
+  groom: "Dr. Zaigham Amjad",
+  groomParents: "S/o Mr. & Mrs. Dr. Amjad Naseem",
+  ceremony: "Walima",
+
+  // Walima event date from the invitation image: Friday, 18 December 2026.
+  date: { day: "Friday", number: "18", month: "December", year: "2026" },
+  arrival: { label: "Arrival of Guests", time: "7:00 PM" },
+  dinner:  { label: "Dinner",            time: "8:00 PM" },
+
+  // Walima venue details from the invitation image.
+  venue: { label: "Venue", name: "Noor Mahal Marquee", location: "Opp. Giga Mall, G.T. Road, Islamabad" },
+  // Google Maps directions search for the Walima venue.
+  mapsLink: "https://www.google.com/maps/search/?api=1&query=Noor+Mahal+Marquee+Opp.+Giga+Mall+G.T.+Road+Islamabad",
+  // Image of the card's QR code. Replace with another image URL or data: URI if you wish. "" hides it.
+  qrImage: "",
+
+  lookingForward: { title: "Looking Forward", names: ["Jamal Ahmed", "Asad Salman", "Dr. Hani Jawad", "Ammar Tahir"] },
+  rsvp: { title: "R.S.V.P", numbers: ["0304-4602100", "0322-5368646"] },
+
+  music: {
+    // Plays through YouTube's official player (nothing is downloaded or copied). This works when the page is
+    // hosted on your own site. Some preview environments block YouTube, so a link to the song is offered instead.
+    youtubeId: "CWfCp96-yck",
+    youtubeUrl: "https://www.youtube.com/watch?v=CWfCp96-yck",
+    // Optional: your own audio file (.mp3 URL). If set, it is used instead of YouTube.
+    audioSrc: ""
+  },
+
+  colors: { ivory: "#fbf4e6", sage: "#cdd4b4", sage2: "#b9c39c", olive: "#4e5c37", ink: "#2b3320", gold: "#a07d2a", goldDark: "#7a5c17" }
+};
+
+/* ==========================================================================
+   Rendering
+   ========================================================================== */
+(function () {
+  const C = CONFIG, $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
+  const st = document.documentElement.style;
+  const cm = { ivory: "--ivory", sage: "--sage", sage2: "--sage-2", olive: "--olive", ink: "--ink", gold: "--gold", goldDark: "--gold-d" };
+  Object.keys(C.colors).forEach((k) => cm[k] && st.setProperty(cm[k], C.colors[k]));
+
+  /* ---------- botanical drawing helpers ---------- */
+  const rng = (seed) => { let s = seed; return () => (s = (s * 16807) % 2147483647) / 2147483647; };
+  const greens = ["#5f6f3f", "#7b8a56", "#4a5a31", "#6b7b49"];
+  const leaf = (x, y, a, l, c) => `<ellipse cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" rx="${l.toFixed(1)}" ry="${(l * .36).toFixed(1)}" transform="rotate(${a.toFixed(0)} ${x.toFixed(1)} ${y.toFixed(1)})" fill="${c}"/>`;
+  function rose(x, y, r, k) {
+    const f = ["#fffaf0", "#f7ecd6", "#efe1c4"][k % 3];
+    let g = `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(1)}" fill="${f}" stroke="#d3c19a" stroke-width=".7"/>`;
+    for (let i = 0; i < 4; i++) {
+      const rr = r * (.84 - i * .2);
+      g += `<path d="M${(x - rr).toFixed(1)} ${y.toFixed(1)} A${rr.toFixed(1)} ${rr.toFixed(1)} 0 1 1 ${(x + rr * .25).toFixed(1)} ${(y + rr * .95).toFixed(1)}" fill="none" stroke="#c4ae82" stroke-width=".8" opacity="${(.85 - i * .12).toFixed(2)}" transform="rotate(${i * 80 + k * 23} ${x.toFixed(1)} ${y.toFixed(1)})"/>`;
+    }
+    return g + `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(r * .1).toFixed(1)}" fill="#d9c18a"/>`;
+  }
+  function blossom(x, y, r) {
+    let g = "";
+    for (let i = 0; i < 5; i++) { const a = (i / 5) * 6.283; g += `<circle cx="${(x + Math.cos(a) * r * .8).toFixed(1)}" cy="${(y + Math.sin(a) * r * .8).toFixed(1)}" r="${(r * .62).toFixed(1)}" fill="#fffdf6" stroke="#e6dcc2" stroke-width=".4"/>`; }
+    return g + `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(r * .35).toFixed(1)}" fill="#d9c18a"/>`;
+  }
+  // A cluster that grows out of the top-left corner of a 220x220 box (mirror it with CSS for the others).
+  function cluster(cls, seed) {
+    const R = rng(seed), S = 220; let leaves = "", roses = "", small = "", dots = "";
+    let vine = `<path d="M0 6 C 70 0, 130 30, 214 14" fill="none" stroke="#5f6f3f" stroke-width="1.8"/><path d="M6 0 C 0 70, 30 130, 14 214" fill="none" stroke="#5f6f3f" stroke-width="1.8"/>`;
+    for (let i = 0; i < 70; i++) {
+      const u = R(), v = R(), d = u + v; if (d > 1.05 - R() * .2) continue;
+      leaves += leaf(u * S, v * S, R() * 180, 11 + (1 - d) * 9, greens[(R() * 4) | 0]);
+    }
+    for (let i = 0; i < 90; i++) {
+      const u = R(), v = R(), d = u + v; if (d > .95) continue;
+      const big = (1 - d);
+      if (big > .55 && roses.length < 4000 && R() < .28) roses += rose(u * S + 6, v * S + 6, 12 + big * 14, i);
+      else if (R() < .35) small += blossom(u * S, v * S, 3.5 + R() * 2.5);
+      else dots += `<circle cx="${(u * S).toFixed(1)}" cy="${(v * S).toFixed(1)}" r="${(1 + R() * 1.4).toFixed(1)}" fill="#fffdf6"/>`;
+    }
+    roses += rose(30, 34, 27, 0) + rose(78, 24, 19, 1) + rose(26, 84, 20, 2) + rose(62, 66, 16, 1) + rose(112, 50, 13, 0) + rose(48, 118, 13, 2);
+    return `<svg class="${cls}" viewBox="0 0 ${S} ${S}" aria-hidden="true">${vine}${leaves}${dots}${small}${roses}</svg>`;
+  }
+  const chandelier = `<svg class="chand" viewBox="0 0 160 150" aria-hidden="true" fill="none" stroke="#a07d2a" stroke-width="1.3" stroke-linecap="round">
+      <path d="M80 0 V30"/><circle cx="80" cy="34" r="4" fill="#d2b062"/>
+      <path d="M80 38 C 80 60, 40 62, 24 84 M80 38 C 80 60, 120 62, 136 84 M80 38 V92"/>
+      <path d="M24 84 C 46 104, 114 104, 136 84" /><path d="M36 92 C 56 112, 104 112, 124 92" opacity=".7"/>
+      <path d="M26 84 v-12 M54 94 v-12 M80 98 v-12 M106 94 v-12 M134 84 v-12" stroke-width="2.4" stroke="#d2b062"/>
+      <path d="M26 66 q-3 -6 0 -10 q3 4 0 10Z M54 76 q-3 -6 0 -10 q3 4 0 10Z M80 80 q-3 -6 0 -10 q3 4 0 10Z M106 76 q-3 -6 0 -10 q3 4 0 10Z M134 66 q-3 -6 0 -10 q3 4 0 10Z" fill="#f3d98a" stroke="none"/>
+      <path d="M44 106 v18 M66 112 v26 M80 114 v32 M94 112 v26 M116 106 v18" stroke-width="1" opacity=".8"/>
+      <circle cx="44" cy="126" r="2.200" fill="#d2b062"/><circle cx="66" cy="140" r="2.200" fill="#d2b062"/><circle cx="80" cy="148" r="2.600" fill="#d2b062"/><circle cx="94" cy="140" r="2.200" fill="#d2b062"/><circle cx="116" cy="126" r="2.200" fill="#d2b062"/></svg>`;
+  const fleuron = `<svg class="fleuron" viewBox="0 0 240 28" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" aria-hidden="true">
+      <path d="M4 14 H92 M148 14 H236" opacity=".7"/><path d="M92 14 C 100 4, 110 4, 120 14 C 130 24, 140 24, 148 14"/>
+      <circle cx="120" cy="14" r="3" fill="currentColor"/><path d="M104 14 q-6 8 -14 6 M136 14 q6 8 14 6" /></svg>`;
+
+  /* ---------- icons ---------- */
+  const calIcon = `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="10" width="36" height="32" rx="3"/><path d="M6 20h36M16 5v9M32 5v9"/><circle cx="24" cy="31" r="3" fill="currentColor"/></svg>`;
+  const clockIcon = `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="24" cy="24" r="20"/><circle cx="24" cy="24" r="17" stroke-width="1"/><path d="M24 24 L17 32 M24 24 V10"/><circle cx="24" cy="24" r="1.800" fill="currentColor"/></svg>`;
+  const dinnerIcon = `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="24" cy="24" r="9.500" fill="currentColor"/><circle cx="24" cy="24" r="14"/><path d="M5 8v10c0 2.500 1.500 3.500 3.500 3.500S12 20.500 12 18V8M8.500 8v33"/><path d="M42 8c-3 3-4 9-3 16h3v17"/></svg>`;
+  const pinIcon = `<svg class="pin" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 29s9-8 9-16a9 9 0 1 0-18 0c0 8 9 16 9 16z"/><circle cx="16" cy="13" r="3.200"/></svg>`;
+
+  /* ---------- gate ---------- */
+  $("gate-corners").innerHTML = ["tl", "tr", "bl", "br"].map((p, i) => cluster("gate-corner " + p, 11 + i * 7)).join("");
+  $("g-bism").textContent = C.bismillah;
+  $("g-names").innerHTML = `${esc(C.bride)}<span class="amp">&amp;</span>${esc(C.groom)}`;
+  $("g-barat").textContent = C.ceremony;
+
+  /* ---------- card ---------- */
+  const d = C.date, tel = (n) => String(n).replace(/[^\d+]/g, "");
+  const qr = C.qrImage ? `<a class="qr" href="${C.mapsLink}" target="_blank" rel="noopener noreferrer" aria-label="Open venue location"><img src="${C.qrImage}" alt="QR code for the venue location"></a><div class="qrcap">Scan for location</div>` : "";
+  $("card").innerHTML = `
+    ${["tl", "tr", "bl", "br"].map((p, i) => cluster("cluster " + p, 31 + i * 13)).join("")}
+    ${chandelier}
+    <p class="bism">${esc(C.bismillah)}</p>
+    <h1 class="script hosts gold" style="font-weight:400">${esc(C.hosts.replace(/ SI\(M\)$/, ""))}<span class="host-suffix"> SI(M)</span></h1>
+    <p class="req">${esc(C.requestLine)}</p>
+    <div class="script etitle gold">${esc(C.eventTitle)}</div>
+    <p class="small-i">${esc(C.daughterLine)}</p>
+    <div class="script person gold">${esc(C.bride)}</div>
+    <p class="small-i">${esc(C.withWord)}</p>
+    <div class="script person gold">${esc(C.groom)}</div>
+    <p class="parents">${esc(C.groomParents)}</p>
+    ${fleuron}
+    <div class="script barat gold reveal">${esc(C.ceremony)}</div>
+
+    <div class="events reveal">
+      <div class="ev"><div class="what">${esc(d.day)}</div><div class="num">${esc(d.number)}</div><div class="mo">${esc(d.month)}<br>${esc(d.year)}</div></div>
+      <div class="ev"><div class="what">${esc(C.arrival.label)}</div>${clockIcon}<div class="time">${esc(C.arrival.time)}</div></div>
+      <div class="ev"><div class="what">${esc(C.dinner.label)}</div>${dinnerIcon}<div class="time">${esc(C.dinner.time)}</div></div>
+    </div>
+
+    <div class="reveal" style="margin-top:1.4rem">
+      <div class="vtag"><span>${esc(C.venue.label)}</span></div>
+      ${pinIcon}
+      <div class="script vname gold">${esc(C.venue.name)}</div>
+      <p class="vloc">${esc(C.venue.location)}</p>
+      <a class="btn" href="${C.mapsLink}" target="_blank" rel="noopener noreferrer">Get Directions</a>
+    </div>
+    ${fleuron}
+    <div class="foot reveal">
+      <div class="lf"><h3>${esc(C.lookingForward.title)}</h3><ul>${C.lookingForward.names.map((n) => `<li>${esc(n)}</li>`).join("")}</ul></div>
+      <div>${qr}</div>
+      <div class="rsvp"><h3>${esc(C.rsvp.title)}</h3><ul>${C.rsvp.numbers.map((n) => `<li><a class="tel" href="tel:${tel(n)}">${esc(n)}</a></li>`).join("")}</ul></div>
+    </div>`;
+  $("footer").textContent = `${C.bride} & ${C.groom}  ·  ${C.ceremony}  ·  ${d.day}, ${d.number} ${d.month} ${d.year}`;
+
+  /* ---------- scroll reveal (only blocks below the fold start hidden) ---------- */
+  const els = [...document.querySelectorAll(".reveal")];
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .1 });
+    els.forEach((el) => { if (el.getBoundingClientRect().top > innerHeight * .95) { el.classList.add("will"); io.observe(el); } });
+  }
+
+  /* ---------- music ---------- */
+  // The YouTube player is prepared while the cover is showing, so the tap on "Open Invitation"
+  // can start the song immediately (phones only allow sound that starts from a tap).
+  const btn = $("music"), pop = $("pop"), label = $("music-label");
+  let on = false, want = false, audio = null, yt = null, ytState = "idle", popTimer;
+  const M = C.music;
+  btn.classList.add("show");
+  function setOn(v) { on = v; btn.classList.toggle("on", v); btn.setAttribute("aria-pressed", v); label.textContent = v ? "Music Off" : "Music On"; }
+  function showPop(html, ms) { pop.innerHTML = html; pop.hidden = false; clearTimeout(popTimer); popTimer = setTimeout(() => { pop.hidden = true; }, ms || 9000); }
+  function fallback() {
+    want = false; setOn(false);
+    showPop(M.youtubeUrl ? `The song can't play inside this page here. <a href="${M.youtubeUrl}" target="_blank" rel="noopener noreferrer">Listen on YouTube</a>` : "Add a song in CONFIG.music.", 12000);
+  }
+  function loadYT() {
+    return new Promise((res) => {
+      if (window.YT && YT.Player) return res(true);
+      const s = document.createElement("script"); s.src = "https://www.youtube.com/iframe_api";
+      s.onerror = () => res(false); window.onYouTubeIframeAPIReady = () => res(true);
+      document.head.appendChild(s); setTimeout(() => res(false), 6000);
+    });
+  }
+  async function prepare() {
+    if (M.audioSrc || !M.youtubeId || ytState !== "idle") return;
+    ytState = "loading";
+    if (!(await loadYT())) { ytState = "failed"; if (want) fallback(); return; }
+    try {
+      yt = new YT.Player("ytp", { width: "200", height: "200", videoId: M.youtubeId,
+        playerVars: { controls: 0, loop: 1, playlist: M.youtubeId, playsinline: 1, rel: 0, modestbranding: 1 },
+        events: {
+          onReady: (e) => { ytState = "ready"; e.target.setVolume(75); if (want) e.target.playVideo(); },
+          onStateChange: (e) => { if (e.data === 1) setOn(true); else if (e.data === 2 && !want) setOn(false); else if (e.data === 0) e.target.playVideo(); },
+          onError: () => { ytState = "failed"; if (want) fallback(); }
+        } });
+    } catch (err) { ytState = "failed"; if (want) fallback(); }
+  }
+  function start() {
+    want = true; pop.hidden = true;
+    if (M.audioSrc) {
+      if (!audio) { audio = new Audio(M.audioSrc); audio.loop = true; }
+      return audio.play().then(() => setOn(true)).catch(() => { want = false; setOn(false); });
+    }
+    if (!M.youtubeId) return fallback();
+    if (ytState === "ready") { yt.playVideo(); setOn(true); }   // runs inside the tap, so it is allowed
+    else if (ytState === "failed") fallback();
+    else prepare();                                            // still loading: plays as soon as it is ready
+  }
+  function stop() { want = false; if (audio) audio.pause(); if (yt && ytState === "ready") yt.pauseVideo(); setOn(false); }
+  btn.addEventListener("click", () => (on ? stop() : start()));
+  prepare();
+
+  /* ---------- open the doors ---------- */
+  const gate = $("gate");
+  document.body.classList.add("locked");
+  $("open-btn").addEventListener("click", () => {
+    $("open-btn").disabled = true;
+    gate.classList.add("open");
+    start();
+    setTimeout(() => gate.classList.add("fade"), 1800);
+    setTimeout(() => { gate.classList.add("gone"); document.body.classList.remove("locked"); window.scrollTo(0, 0); }, 2700);
+  });
+
+  /* ---------- gentle parallax ---------- */
+  const washes = [...document.querySelectorAll("#bg i")];
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    let tick = false;
+    addEventListener("scroll", () => { if (tick) return; tick = true; requestAnimationFrame(() => { washes.forEach((w) => { w.style.transform = `translateY(${scrollY * w.dataset.s * 4}px)`; }); tick = false; }); }, { passive: true });
+  }
+
+  /* ---------- falling petals ---------- */
+  const cv = $("fx"), cx = cv.getContext("2d");
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches && cx) {
+    const r = devicePixelRatio || 1; let W, H; const P = [];
+    const rs = () => { W = cv.width = innerWidth * r; H = cv.height = innerHeight * r; };
+    rs(); addEventListener("resize", rs);
+    const cols = ["#fffaf0", "#f7ecd6", "#e9d6a4", "#d2b062"];
+    const mk = (init) => ({ x: Math.random() * W, y: init ? Math.random() * H : -20, s: (Math.random() * 2.600 + 2.600) * r, vy: (Math.random() * .4 + .22) * r,
+      ph: Math.random() * 6.28, rot: Math.random() * 6.28, vr: (Math.random() - .5) * .025, c: cols[(Math.random() * cols.length) | 0], a: Math.random() * .3 + .35, gold: Math.random() < .3 });
+    for (let i = 0; i < (innerWidth < 600 ? 14 : 24); i++) P.push(mk(true));
+    (function frame() {
+      cx.clearRect(0, 0, W, H);
+      P.forEach((p, i) => {
+        p.y += p.vy; p.ph += .018; p.x += Math.sin(p.ph) * .55 * r; p.rot += p.vr;
+        if (p.y > H + 20) P[i] = mk(false);
+        cx.save(); cx.globalAlpha = p.a; cx.translate(p.x, p.y); cx.rotate(p.rot); cx.fillStyle = p.c;
+        cx.beginPath();
+        if (p.gold) cx.arc(0, 0, p.s * .35, 0, 6.28); else cx.ellipse(0, 0, p.s, p.s * .55, 0, 0, 6.28);
+        cx.fill(); cx.restore();
+      });
+      requestAnimationFrame(frame);
+    })();
+  }
+})();
+</script>
+
+</body>
+</html>
